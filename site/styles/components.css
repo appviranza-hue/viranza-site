@@ -271,6 +271,16 @@ summary::-webkit-details-marker {
 @media (min-width: 900px) {
   .hero__visual { order: 1; }
 }
+@media (max-width: 899px) {
+  .hero__visual--brand-repeat {
+    display: none;
+  }
+}
+@media (max-width: 899px) {
+  .hero__visual--brand-repeat {
+    display: none;
+  }
+}
 .hero__eyebrow-row {
   display: flex;
   align-items: center;

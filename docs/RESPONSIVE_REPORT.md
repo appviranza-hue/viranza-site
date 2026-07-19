@@ -101,3 +101,8 @@ Nova rodada de screenshots em home, `/fonte/` e `/erp/`, cobrindo exatamente a m
 - A grade de inteligência foi reduzida a seis cartões, fechando duas linhas completas no desktop e mantendo o comportamento existente de uma ou duas colunas nos breakpoints menores.
 - Validação estática executada nas 8 páginas: sem recursos locais ausentes, sem IDs duplicados, um H1 por página, `noindex,nofollow` em todas e nenhuma variável CSS indefinida.
 - A captura automatizada local permaneceu limitada pelo isolamento entre o navegador e o servidor de teste desta sessão. A validação estrutural e de breakpoints foi concluída; recomenda-se conferir os recortes em navegador real após o próximo deploy feito pelo usuário.
+# Adendo — correção do bloco Fontê na home móvel (2026-07-19)
+
+- Corrigidos os seletores do tema escuro quando `.fonte-scope` e `.fonte-dark` pertencem ao mesmo elemento; o bloco volta a usar fundo e contraste coerentes com o território visual do Fontê.
+- O visual que repetia o wordmark na segunda coluna foi ocultado abaixo de `900px`, pois o logotipo completo já aparece antes do título. Isso elimina o grande espaço vazio observado no iPhone sem remover informação essencial.
+- Em desktop, a composição de duas colunas e o wordmark completo permanecem.

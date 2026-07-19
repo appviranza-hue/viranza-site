@@ -269,3 +269,8 @@ Revisão geral realizada sobre os achados visuais levantados pelo usuário, sem 
 - Testes: 8 páginas com um H1, `noindex,nofollow`, IDs únicos e recursos locais existentes; `robots.txt` continua `Disallow: /`; JavaScript passou em `node --check`; nenhuma variável CSS indefinida; `git diff --check` sem erro.
 - Backup: `backups/consolidated-visual-refinement-20260719/`.
 - Nenhum commit, push, deploy, alteração de DNS ou publicação foi realizado.
+## 32. Adendo — bloco Fontê na home móvel (2026-07-19)
+
+O print de um iPhone revelou que o contêiner do wordmark repetido permanecia com proporção 4:3 no fluxo móvel, criando um grande espaço vazio. A inspeção também identificou seletores incorretos em `brand-fonte.css`: as regras usavam `.fonte-scope .fonte-dark` (descendente), embora as duas classes pertençam à própria seção.
+
+Correções: seletores alterados para `.fonte-scope.fonte-dark`; visual repetido ocultado abaixo de `900px`; wordmark principal, título, texto e CTA preservados. Desktop mantém a segunda coluna. Backup em `backups/mobile-fonte-home-fix-20260719/`. Nenhum commit, push ou deploy realizado.
