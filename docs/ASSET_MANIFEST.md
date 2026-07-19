@@ -49,3 +49,25 @@ Nenhum arquivo de fonte (WOFF2/TTF/OTF) estava disponível nos pacotes auditados
 ## Tokens de cor do Fontê
 
 `brand-fonte.css` foi escrito manualmente a partir dos valores documentados em `brand-tokens.json`/`brand-tokens.css` do pacote do Fontê (não foi copiado literalmente o arquivo original, para manter namespace e convenção consistentes com o restante do projeto — os valores numéricos são idênticos aos documentados).
+
+## Visuais de produto — uso temporário (2026-07-19)
+
+### Fontê — `site/assets/images/fonte/`
+
+| Ativo | Origem | Uso | Status |
+|---|---|---|---|
+| `fonte-jornada-conceitual-v1.png` | Gerado nesta sessão a pedido do usuário | Painel panorâmico da jornada móvel | Conceito visual; não representa versão pública nem disponibilidade funcional |
+| `fonte-mapa-conceitual-v1.png` | Gerado nesta sessão a pedido do usuário | Exploração visual de mapa e categorias de vendedores | Conceito visual; não representa mapa real, dados reais ou função confirmada |
+
+Os dois ativos são apresentados apenas dentro de uma seção explicitamente identificada como “Conceito de experiência”, acompanhados de ressalva textual. Não são tratados como screenshots do produto.
+
+### Viranza ERP — `site/assets/images/erp/`
+
+| Ativo | Origem | Uso | Status |
+|---|---|---|---|
+| `erp-inventario-teste-v1.png` | Captura fornecida pelo usuário | Estoque e inventário | Tela real do ambiente de teste |
+| `erp-condicional-teste-v1.png` | Captura fornecida pelo usuário | Condicionais | Tela real do ambiente de teste |
+| `erp-etiquetas-teste-v1.png` | Captura fornecida pelo usuário | Etiquetas | Tela real do ambiente de teste |
+| `erp-compras-importacao-teste-v1.png` | Captura fornecida pelo usuário | Compras e importação | Tela real do ambiente de teste; fluxo descrito como em validação |
+
+Foram deliberadamente excluídas as capturas que exibiam nomes, números de telefone, usuário pessoal, loja identificável ou dados de clientes. As imagens selecionadas são temporárias e deverão ser substituídas por um ambiente demonstrativo sanitizado antes da liberação para indexação.

@@ -371,6 +371,115 @@ summary::-webkit-details-marker {
 .product-block--fonte {
   border-color: rgb(56 79 209 / 24%);
 }
+.product-block__wordmark {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: left center;
+}
+.product-block__wordmark--fonte {
+  height: 42px;
+}
+.product-block__wordmark--viranza {
+  height: 38px;
+}
+.product-block__erp-brand {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  width: fit-content;
+  color: var(--color-text);
+}
+.product-block__erp-brand span {
+  padding-left: var(--space-12);
+  border-left: var(--border-width) solid var(--border-color);
+  font-size: var(--fs-body-sm);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+/* Galerias de produto — conceitos do Fontê e telas reais do ERP */
+.showcase-heading {
+  display: grid;
+  gap: var(--space-24);
+  align-items: end;
+}
+.showcase-heading .eyebrow {
+  margin-bottom: var(--space-8);
+}
+@media (min-width: 900px) {
+  .showcase-heading {
+    grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.85fr);
+  }
+  .showcase-heading > :last-child {
+    justify-self: end;
+  }
+}
+
+.visual-showcase {
+  display: grid;
+  gap: var(--space-32);
+}
+.visual-showcase--grid {
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .visual-showcase--grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.product-visual {
+  min-width: 0;
+  overflow: hidden;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+.product-visual a {
+  display: block;
+  overflow: hidden;
+  background: var(--color-surface-alt);
+}
+.product-visual img {
+  width: 100%;
+  height: auto;
+  transition: transform var(--transition-base);
+}
+.visual-showcase--grid .product-visual img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+}
+.product-visual a:hover img {
+  transform: scale(1.012);
+}
+.product-visual a:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: -3px;
+}
+.product-visual figcaption {
+  padding: var(--space-20) var(--space-24) var(--space-24);
+  color: var(--color-text-muted);
+  font-size: var(--fs-body-sm);
+}
+.product-visual figcaption strong {
+  display: block;
+  margin-bottom: var(--space-4);
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: var(--fs-body);
+}
+@media (prefers-reduced-motion: reduce) {
+  .product-visual img {
+    transition: none;
+  }
+  .product-visual a:hover img {
+    transform: none;
+  }
+}
 
 /* Método — lista de jornada */
 .journey-list {

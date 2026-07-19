@@ -237,3 +237,19 @@ Substituição do e-mail ainda inexistente (`contato@viranza.com.br`) por telefo
 **Achado durante os testes, sem relação com esta missão:** o repositório já possui um segundo commit (`de8032f`) e um remoto `origin` configurado, feitos pelo usuário fora desta sessão — nenhuma ação de commit/push foi tomada por esta missão; todas as edições permanecem apenas no diretório de trabalho, sem `git add`.
 
 Backup em `backups/contact-channels-update-2026-07-19-20260719-165122/`.
+
+## 32. Adendo — Visuais de produto temporários (2026-07-19)
+
+A pedido explícito do usuário, foram incorporados visuais do Fontê e capturas reais do ambiente de teste do Viranza ERP, sem deploy, commit ou push.
+
+**Fontê:** duas artes panorâmicas foram adicionadas a `/fonte/`: uma visão conceitual da jornada móvel e uma exploração conceitual de mapa com categorias de vendedores. Ambas aparecem em seção própria, rotulada como “Conceito de experiência”, com aviso de que não são capturas de versão pública nem confirmação de disponibilidade dos fluxos ilustrados. Nenhuma arte foi usada como prova funcional.
+
+**Viranza ERP:** foram selecionadas quatro capturas do ambiente de teste: inventário, condicionais, etiquetas e compras/importação. Capturas com nomes, telefones, usuário pessoal, loja identificável ou dados de clientes foram deliberadamente excluídas. A tela de importação mantém ressalva explícita de fluxo em validação, em conformidade com a matriz funcional.
+
+**Implementação:** imagens responsivas com dimensões intrínsecas, `loading="lazy"`, `decoding="async"`, textos alternativos descritivos, legendas e links acessíveis para visualização integral. A galeria do ERP usa duas colunas a partir de 768 px e uma coluna no celular. Interações de ampliação respeitam `prefers-reduced-motion`.
+
+**Arquivos alterados:** `site/fonte/index.html`, `site/erp/index.html`, `site/styles/components.css`, `docs/ASSET_MANIFEST.md`, `docs/FINAL_IMPLEMENTATION_REPORT.md`. Novos ativos em `site/assets/images/fonte/` e `site/assets/images/erp/`.
+
+**Validação:** dimensões reais dos seis PNGs conferidas; referências e arquivos correspondentes validados; um H1 por página; `noindex,nofollow` preservado; `robots.txt` continua com `Disallow: /`; nenhuma ocorrência das capturas excluídas foi copiada para `site/`. A renderização automatizada local não pôde ser concluída porque o navegador desta sessão bloqueou tanto `127.0.0.1` quanto `file://`; a restrição não foi contornada. Recomenda-se uma conferência visual humana antes do próximo commit.
+
+Backup em `backups/product-visuals-20260719-180640/`. Nenhum deploy, publicação, commit, push ou alteração de DNS foi realizado.
