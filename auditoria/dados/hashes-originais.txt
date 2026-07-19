@@ -1,0 +1,52 @@
+REGISTRO DE HASHES — ARQUIVOS ORIGINAIS
+Gerado em: 2026-07-18
+Missão: Organização e Auditoria Técnica dos Pacotes Visuais (Etapa 1 do Site Institucional)
+
+================================================================================
+ARQUIVO 1
+================================================================================
+Nome do arquivo:      Viranza_V7_4_1_R2_Pacote_Tecnico.zip
+Caminho original:     C:\Projetos\viranza-site\Viranza_V7_4_1_R2_Pacote_Tecnico.zip
+Caminho da cópia:     C:\Projetos\viranza-site\originais\Viranza_V7_4_1_R2_Pacote_Tecnico.zip
+Tamanho em bytes:     1233593
+Data de modificação:  2026-07-15 22:11:42 -0300
+Data de criação (birth, sistema de arquivos local): 2026-07-18 21:12:31 -0300
+SHA-256 (original):   e96787fb2e35c63c0f94d74d2e545ec683b0ef6a2f786ac5d17ee6f2a11dfe0a
+SHA-256 (cópia):      e96787fb2e35c63c0f94d74d2e545ec683b0ef6a2f786ac5d17ee6f2a11dfe0a
+Resultado:            IDÊNTICO — verificação bem-sucedida
+Integridade do ZIP (unzip -t): sem erros detectados
+
+================================================================================
+ARQUIVO 2
+================================================================================
+Nome do arquivo:      fonte-brand-kit-p8-2b-candidate.zip
+Caminho original:     C:\Projetos\viranza-site\fonte-brand-kit-p8-2b-candidate.zip
+Caminho da cópia:     C:\Projetos\viranza-site\originais\fonte-brand-kit-p8-2b-candidate.zip
+Tamanho em bytes:     1041503
+Data de modificação:  2026-07-17 23:14:50 -0300
+Data de criação (birth, sistema de arquivos local): 2026-07-18 21:13:37 -0300
+SHA-256 (original):   3e19ae58197b02443d2962c8be5225c23cb2a02f16cb9ae20de339cd3b4460ea
+SHA-256 (cópia):      3e19ae58197b02443d2962c8be5225c23cb2a02f16cb9ae20de339cd3b4460ea
+Resultado:            IDÊNTICO — verificação bem-sucedida
+Integridade do ZIP (unzip -t): sem erros detectados
+
+================================================================================
+OBSERVAÇÃO IMPORTANTE
+================================================================================
+No momento da verificação inicial (Etapa 1), já existiam na raiz de
+C:\Projetos\viranza-site duas pastas extraídas manualmente/anteriormente,
+com o mesmo nome-base dos pacotes:
+
+  - Viranza_V7_4_1_R2_Pacote_Tecnico\  (datada de 2026-07-18 21:15)
+  - fonte-brand-kit-p8-2b-candidate\   (datada de 2026-07-18 21:15)
+
+Essas pastas NÃO foram apagadas, movidas ou modificadas por esta missão.
+Elas não fazem parte da estrutura oficial de auditoria (referencias/) e
+foram tratadas apenas como contexto pré-existente. A extração oficial
+desta auditoria foi feita separadamente para dentro de:
+
+  - referencias\viranza-pacote-tecnico\
+  - referencias\fonte-brand-kit-p8-2b\
+
+Nenhum arquivo original (os dois .zip na raiz) foi apagado, renomeado
+ou alterado.

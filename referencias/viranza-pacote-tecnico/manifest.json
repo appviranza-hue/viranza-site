@@ -1,0 +1,54 @@
+{
+  "package": "Viranza V7.4.1-R2",
+  "source_of_truth": "svg/official/viranza-symbol-color.svg",
+  "renderers": {
+    "CairoSVG": "2.8.2",
+    "Inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "ImageMagick": "Version: ImageMagick 7.1.2-1 Q16-HDRI x86_64 23308 https://imagemagick.org"
+  },
+  "official_svg": [
+    "viranza-d7-wordmark-control.svg",
+    "viranza-lockup-slogan-color.svg",
+    "viranza-lockup-slogan-negative.svg",
+    "viranza-symbol-color.svg",
+    "viranza-symbol-micro-color.svg",
+    "viranza-symbol-micro-mono-dark.svg",
+    "viranza-symbol-micro-negative.svg",
+    "viranza-symbol-mono-dark.svg",
+    "viranza-symbol-mono-light.svg",
+    "viranza-symbol-negative.svg",
+    "viranza-wordmark-integrated-color.svg",
+    "viranza-wordmark-integrated-mono-dark.svg",
+    "viranza-wordmark-integrated-negative.svg"
+  ],
+  "research_svg": [
+    "viranza-b7-reference.svg",
+    "viranza-c7-reference.svg"
+  ],
+  "field_orders": {
+    "O1": [
+      "A7.4.1",
+      "B7",
+      "C7",
+      "D7"
+    ],
+    "O2": [
+      "C7",
+      "D7",
+      "A7.4.1",
+      "B7"
+    ],
+    "O3": [
+      "B7",
+      "A7.4.1",
+      "D7",
+      "C7"
+    ],
+    "O4": [
+      "D7",
+      "C7",
+      "B7",
+      "A7.4.1"
+    ]
+  }
+}

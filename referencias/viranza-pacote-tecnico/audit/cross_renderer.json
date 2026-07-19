@@ -1,0 +1,626 @@
+[
+  {
+    "asset": "a741-color",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 130.2529,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 12.4561,
+    "max_channel_difference": 63
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.25,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 127.9587,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 8.5006,
+    "max_channel_difference": 73
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.275,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 133.2444,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 7.7478,
+    "max_channel_difference": 81
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2535,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 138.1816,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 6.4202,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-color",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2422,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 130.1719,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 81.1992,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.25,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 127.88,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 55.0237,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.275,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 133.0556,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 48.947,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2535,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 138.1011,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 39.9045,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-negative",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2422,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 130.1826,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 11.9639,
+    "max_channel_difference": 63
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2344,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 129.8031,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 8.585,
+    "max_channel_difference": 73
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.255,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 135.7604,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 7.7704,
+    "max_channel_difference": 81
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2326,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 141.3049,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 6.4783,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-mono",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2227,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 115.6133,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 11.4814,
+    "max_channel_difference": 79
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.3047,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 125.5544,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 10.2163,
+    "max_channel_difference": 80
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.29,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 125.1432,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 7.497,
+    "max_channel_difference": 170
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2917,
+    "alpha_components": 1
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 129.26,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 5.5486,
+    "max_channel_difference": 149
+  },
+  {
+    "asset": "a741-micro",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2725,
+    "alpha_components": 1
+  },
+  {
+    "asset": "b7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 132.4238,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 30.4541,
+    "max_channel_difference": 246
+  },
+  {
+    "asset": "b7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2344,
+    "alpha_components": 1
+  },
+  {
+    "asset": "b7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 131.6506,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 20.4962,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.255,
+    "alpha_components": 1
+  },
+  {
+    "asset": "b7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 137.8806,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 18.3485,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2326,
+    "alpha_components": 1
+  },
+  {
+    "asset": "b7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 140.948,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 14.04,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "b7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2246,
+    "alpha_components": 1
+  },
+  {
+    "asset": "c7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 134.7031,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "c7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 12.6592,
+    "max_channel_difference": 211
+  },
+  {
+    "asset": "c7",
+    "size_px": 16,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2344,
+    "alpha_components": 1
+  },
+  {
+    "asset": "c7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 133.2444,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "c7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 8.2119,
+    "max_channel_difference": 65
+  },
+  {
+    "asset": "c7",
+    "size_px": 20,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.235,
+    "alpha_components": 1
+  },
+  {
+    "asset": "c7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 139.987,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "c7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 8.8155,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "c7",
+    "size_px": 24,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.224,
+    "alpha_components": 1
+  },
+  {
+    "asset": "c7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "Inkscape",
+    "mean_channel_difference": 142.8926,
+    "max_channel_difference": 255
+  },
+  {
+    "asset": "c7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "ImageMagick",
+    "mean_channel_difference": 6.1721,
+    "max_channel_difference": 116
+  },
+  {
+    "asset": "c7",
+    "size_px": 32,
+    "reference": "CairoSVG",
+    "comparison": "metrics",
+    "mean_channel_difference": "",
+    "max_channel_difference": "",
+    "alpha_coverage": 0.2217,
+    "alpha_components": 1
+  }
+]

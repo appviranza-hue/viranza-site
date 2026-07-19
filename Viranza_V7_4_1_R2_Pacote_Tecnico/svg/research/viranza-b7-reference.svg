@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+ role="img" aria-label="Viranza B7 V Fluxo">
+  <path fill="#1E56D6" d="M8 8H20L31 35L26 42L8 8Z"/>
+  <path fill="#0B1E3A" d="M44 8H56L38 42L33 35L44 8Z"/>
+  <circle cx="32" cy="47" r="8.5" fill="#F5A623"/>
+</svg>

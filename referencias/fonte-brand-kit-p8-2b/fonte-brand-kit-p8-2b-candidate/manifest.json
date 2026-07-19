@@ -1,0 +1,451 @@
+{
+  "package": "fonte-brand-kit-p8-2b-candidate",
+  "status": "candidate",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1170,
+      "sha256": "9adb8fa33ac93257d2f89a4084070a60a061b0d5abc1dcd32ad6da97535dc392"
+    },
+    {
+      "path": "assets/platform/android-background.svg",
+      "bytes": 115,
+      "sha256": "66bfb36e60079f25df7745bb25a4d4010cc7d82bcebeb52d8cd5f09960a1c7e6"
+    },
+    {
+      "path": "assets/platform/android-foreground.svg",
+      "bytes": 2725,
+      "sha256": "6144bbf0e186c9d0e4ebe025138c9ad0db792df6885e8d12eaa51305f421984b"
+    },
+    {
+      "path": "assets/platform/android-monochrome.svg",
+      "bytes": 2725,
+      "sha256": "6798b910d6d36025d94637d2ce576f4d5b901bb76def663184cdcb268a2e6469"
+    },
+    {
+      "path": "assets/platform/favicon-16.png",
+      "bytes": 515,
+      "sha256": "241b799d2c3cc3ed8ae599a68c798280bedb1cd76661cf7ad626f36cd939863c"
+    },
+    {
+      "path": "assets/platform/favicon-32.png",
+      "bytes": 928,
+      "sha256": "d4b8fb19ca85bc086c201202028a2d3be85828d47f1c8fb8d419cb3c8803afdd"
+    },
+    {
+      "path": "assets/platform/ios-app-icon-dark-1024.png",
+      "bytes": 39717,
+      "sha256": "50a0d9854a4fa0e7ff606efc4a38503109c341173600062d865762b31d2c7248"
+    },
+    {
+      "path": "assets/platform/ios-app-icon-dark.svg",
+      "bytes": 2778,
+      "sha256": "6023e9d0168f447b01ee559ccabfffe346d5b0746c5e21b9a5f8a051c66b4e45"
+    },
+    {
+      "path": "assets/platform/ios-app-icon-light-1024.png",
+      "bytes": 38038,
+      "sha256": "31b1a6b23b600dd5435bc2b07902c582e381edba7a25ee9b5ed93e8c55e25096"
+    },
+    {
+      "path": "assets/platform/ios-app-icon-light.svg",
+      "bytes": 2778,
+      "sha256": "98d5f926f81e6b1ab13b692e0a64a2c6c3c55c7c666dbdf07936adc205bcf3b7"
+    },
+    {
+      "path": "assets/platform/notification-24.png",
+      "bytes": 466,
+      "sha256": "9c662eecd261c7d6d658b4be88924dda37a03053aa962c92525dc24b88bc4979"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-1024.png",
+      "bytes": 32987,
+      "sha256": "5c999fd07ea82113c86662a7991f00dade7405aab1b40e843d9a0236ea154460"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-128.png",
+      "bytes": 3472,
+      "sha256": "63c762f56bed471a031f044fd19d3f272bd926e0dc59cc6c5570ae42448dbf28"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-16.png",
+      "bytes": 510,
+      "sha256": "c142fffd81ad8f49d12e01a415a1b0e538b0a31e9da86159ab6bff10589bdab0"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-24.png",
+      "bytes": 708,
+      "sha256": "aa412ad97b0a6f2d18c49bdf9216449e4cceeb72136cf09d7a83c580b1e0672d"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-256.png",
+      "bytes": 7165,
+      "sha256": "fd1fe1d68965fa6530b2380576d4adffd0d1b60f22f2eed2c6c9b4c280e724f5"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-32.png",
+      "bytes": 928,
+      "sha256": "d4b8fb19ca85bc086c201202028a2d3be85828d47f1c8fb8d419cb3c8803afdd"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-48.png",
+      "bytes": 1347,
+      "sha256": "06e3e67625b27e6025507184e400243f69ecc6fbdc65934c772436162cab6753"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-512.png",
+      "bytes": 14999,
+      "sha256": "f0ecc01e91e24ae43f82724bae673e5dbdaa7593be7d6db82e934c8397de38f7"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-64.png",
+      "bytes": 1747,
+      "sha256": "d3f0071f2cf0f3b67a2f60e571a670589b1556498cdd17e684f233d0b38c24a4"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-black-1024.png",
+      "bytes": 33208,
+      "sha256": "d68963d84a72d8dfb5c8d0d3a2c990c4a30025d98d13f7bb11f2242ec97c553b"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-black-128.png",
+      "bytes": 3495,
+      "sha256": "25d98c30754d578dfd876a3908fe265a18ceb334210cb5712b25b40617fd6a6c"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-black-32.png",
+      "bytes": 936,
+      "sha256": "bfc74b096059c629ad7a087dd98d1a2b36b59ab4df9fefba40e5124182297da4"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-black-512.png",
+      "bytes": 15199,
+      "sha256": "1a335204aefd397b3b4ddd67778babec52f3e9ebecb8deba28aaefcaa0760bf3"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-black-64.png",
+      "bytes": 1810,
+      "sha256": "b90e394a57e5def5ff3e0f6d72a277fd0eda35dd7c8128a0872cc43440f7dcb4"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-indigo-light-1024.png",
+      "bytes": 31289,
+      "sha256": "2b94a608a101d2e99c2ecdffa34c470a91d24856b68c0fc7bd74a54713b9f51a"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-indigo-light-128.png",
+      "bytes": 3234,
+      "sha256": "2edcb2c4675e478b39c529e2d7e4c556ecc264e9e0a1bdfdf3951051d6e83849"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-indigo-light-32.png",
+      "bytes": 858,
+      "sha256": "f7bae4f2dd4ce43392e78c17f0b9acaf4e86aad56eeb683f6c5f3abf99aa2284"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-indigo-light-512.png",
+      "bytes": 14180,
+      "sha256": "812d358c2783a5704bca46df6555e05f8eb3ddffe2fe3c83c6766f62dea54720"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-indigo-light-64.png",
+      "bytes": 1627,
+      "sha256": "8978e6c46d6264fa49fc1a3dc97f63af53b3a1f4e37236a55bd891f914fb4bf7"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-white-1024.png",
+      "bytes": 26637,
+      "sha256": "b770422ef69c9750bf7fe9a5af3533933d310b5d4353579987c30e35dc57d29d"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-white-128.png",
+      "bytes": 2341,
+      "sha256": "6c14dc9d7bfa321e19fb16d33c369b1128e3a786be59420f15989c3158f85f25"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-white-32.png",
+      "bytes": 580,
+      "sha256": "19cb51ae1ff5615bb60f633ee9582cdb7b3127bb7ff4b38ff4a21874d0cd82d5"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-white-512.png",
+      "bytes": 11886,
+      "sha256": "af5e1d0d3b74d4da7ef096c9f3a323afd2e8b78f38a6910ae3a3934fda385311"
+    },
+    {
+      "path": "assets/png/symbol-master/fonte-symbol-master-white-64.png",
+      "bytes": 1113,
+      "sha256": "22936ac6e51e14ff506fd4f7976a72fe79774e7b9b98f6aa02ef2c29e6e1fc13"
+    },
+    {
+      "path": "assets/png/symbol-micro/fonte-symbol-micro-16.png",
+      "bytes": 515,
+      "sha256": "241b799d2c3cc3ed8ae599a68c798280bedb1cd76661cf7ad626f36cd939863c"
+    },
+    {
+      "path": "assets/png/symbol-micro/fonte-symbol-micro-24.png",
+      "bytes": 728,
+      "sha256": "47393ecea47b320de5496cc09b5c1a7b4e541e5c0842c416893fc2f1b9adeaec"
+    },
+    {
+      "path": "assets/png/symbol-micro/fonte-symbol-micro-32.png",
+      "bytes": 964,
+      "sha256": "6ba9f78d765c438bcbf81d68bf6171ffa0feb3af73c4b697223ca2c23251e215"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-black-1024.png",
+      "bytes": 23467,
+      "sha256": "b12ec8910cb72998592589264e6dd379919bfc2125aeccc0c04a384ad528df44"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-black-2048.png",
+      "bytes": 50381,
+      "sha256": "ce18d1c31d6e9ccdae4625c659ec3505042bc396b19e5c2ca648250db8717226"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-black-256.png",
+      "bytes": 5578,
+      "sha256": "8e534649c76e8269f7fc860fb8bfcafe411d627ff0b980a882160269beee3f02"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-black-512.png",
+      "bytes": 11168,
+      "sha256": "dd7ab40b590268e76d21ff19ce29dd31e90e07a0adf06a8e8720fdd478142c07"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-1024.png",
+      "bytes": 23925,
+      "sha256": "ad7130ef09dd515427f8adc4ac39b31fb5bcced080bb993e2efd0cea9207a56f"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-2048.png",
+      "bytes": 51469,
+      "sha256": "97b180b4010293f08cdee7556d30c45229e802c22824598a0adc6b050f7ee795"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-256.png",
+      "bytes": 5695,
+      "sha256": "8abe935fae11b461ef78abf82c6da62d780a09b10b4085e23e4e881f21f30e81"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-512.png",
+      "bytes": 11268,
+      "sha256": "569ba01e7adf6db73c2aa5eb343d8957b6e27d0a49edf1222cd74d9264ab4e8d"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-light-1024.png",
+      "bytes": 22503,
+      "sha256": "26d38593de7e30e5bfe9c26214aad5fbb01f7d96489aa17b0da518384ae1ae00"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-light-2048.png",
+      "bytes": 48627,
+      "sha256": "5e27e64bf073c66def0b63436b1b5ff22ca62a3b43a0a79890d77d910afb5e10"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-light-256.png",
+      "bytes": 5328,
+      "sha256": "172c328154ab224d23f8855977ce4849633476bdf1aeb45c54575f966b098571"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-indigo-light-512.png",
+      "bytes": 10549,
+      "sha256": "7680007b051591eb12b2c86c6efda3bb2cd516fbdb4ee4dd74c3f9587be632bf"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-indigo-1024.png",
+      "bytes": 38222,
+      "sha256": "70e6ef9fc8f242a32b4cbe11601149721e798900523c4b581a03b9c94a375d4c"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-indigo-2048.png",
+      "bytes": 79382,
+      "sha256": "9dd76a1bd9521e384e523ecb5a7e68b9e17428db88521b28d56386d0f26d2e4f"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-indigo-256.png",
+      "bytes": 9482,
+      "sha256": "435dcb4c73ccff72ea6d6f38889573e73f3f4043715e47caa574c75e868f82df"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-indigo-512.png",
+      "bytes": 18922,
+      "sha256": "55ad1a78ab7973050c28eb864dfa73a184bf7a9dcf15d300a526cd90de98fdbc"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-white-1024.png",
+      "bytes": 27680,
+      "sha256": "fc6a861197b84fa368fd9723ed60c2caa171bf246fa3a9e79b95271030c00518"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-white-2048.png",
+      "bytes": 59384,
+      "sha256": "1dee282f1e26f12226b1d3f7b5f0e81da3e493520f6fe84bdae0d7bb5c54f894"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-white-256.png",
+      "bytes": 6216,
+      "sha256": "1679e217f27ec66aa69ef3afedbd0f302c7e2f79d683d92fcb2d9803dd34c319"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-lockup-white-512.png",
+      "bytes": 12958,
+      "sha256": "622792ff62c26688c7c41313fab9e8913f9b55a3e8f3843fd262c0d3728ad3e3"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-white-1024.png",
+      "bytes": 18265,
+      "sha256": "8f2f71d86ac0a778d58a7946c881224362e20bd3faa5a27529db8816964ee4f4"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-white-2048.png",
+      "bytes": 40198,
+      "sha256": "94e28d2c2646c0a9aaedab150ee700fe0fb01b25292c21682ce26d0b262d6be5"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-white-256.png",
+      "bytes": 4123,
+      "sha256": "477729adf9715299004b4f240783a85360c776fcf450a7a4ff1c9ee173e1833a"
+    },
+    {
+      "path": "assets/png/wordmark/fonte-wordmark-white-512.png",
+      "bytes": 8420,
+      "sha256": "b80087e0077f8e5d5029cb59128f4c40966e8807d358bab9124ebb0a8516d220"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-master-black.svg",
+      "bytes": 2864,
+      "sha256": "9199c302a4bd7e1a31e98cda8d61f699e984c00168b9a81504120333093c863d"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-master-currentcolor.svg",
+      "bytes": 2868,
+      "sha256": "378549ff41c467d93216b749b14586fac0db5ea4915f4d9e3b35356022e4e4bf"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-master-indigo-light.svg",
+      "bytes": 2871,
+      "sha256": "373e5624123b70b003a7eda5aaa652736e993dd10b244e709cea4f229824c28a"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-master-indigo.svg",
+      "bytes": 2865,
+      "sha256": "7c714243da56248dc978e2ddbead01e8a49d535fda6728d501a5361647fd123d"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-master-white.svg",
+      "bytes": 2864,
+      "sha256": "54779a9ac58382ada71d9cbe74bfb4aff7ef5b2c0909184a4b6a344bb8eb9868"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-micro-black.svg",
+      "bytes": 2755,
+      "sha256": "ff7914763e473f0f457d33e1e5c35c333b2d24c52062d38b86dea11c29b12848"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-micro-currentcolor.svg",
+      "bytes": 2759,
+      "sha256": "783fb46e0ba0ea76bf9ba5f4e9f77699f11833da713bb26044d96c4d9703bdeb"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-micro-indigo-light.svg",
+      "bytes": 2762,
+      "sha256": "0d1f92ae800f59613337fa06bb1e08e1059c1ba55aa641468dce5b5bb094c480"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-micro-indigo.svg",
+      "bytes": 2756,
+      "sha256": "09a85da109eaaa6434459a42d31047d79ee2f1970adca2b88c806f4b7fd8e6d1"
+    },
+    {
+      "path": "assets/svg/fonte-symbol-micro-white.svg",
+      "bytes": 2755,
+      "sha256": "b5aa55db6c43cb11a37d7fb7dc00feffc9d7f3348ca2a2b7283bcfe55cdc5f1e"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-black.svg",
+      "bytes": 3763,
+      "sha256": "7864ce81896eb0b14622af0a6527cdbdcc184f4effed8e7a0e074055c2efd479"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-indigo-light.svg",
+      "bytes": 3763,
+      "sha256": "d407c625d54592f54795a7ff2f48ce3e9e5a04a5e8f00d9f3782b1eb67b01d3a"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-indigo.svg",
+      "bytes": 3763,
+      "sha256": "800e992fdfd7220ff9d213b23f33198cc3781c23e208bef3be8538cf428341a8"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-lockup-indigo.svg",
+      "bytes": 14924,
+      "sha256": "feab6fb4616adee76adbd1a40c801a21a725fac52b122cfc3e14996ab051b4ab"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-lockup-white.svg",
+      "bytes": 14924,
+      "sha256": "9dc978dc2df12daf9c9ef40dc46659e5406bd4998bba76e23660673dc13c1e47"
+    },
+    {
+      "path": "assets/svg/fonte-wordmark-white.svg",
+      "bytes": 3763,
+      "sha256": "89de33f3e06af4ebd246670b303c3d265359ac7ec840c29096794e0d317cf09e"
+    },
+    {
+      "path": "brand-tokens.css",
+      "bytes": 473,
+      "sha256": "37132a58cc7c8891529c2faeca31a323783196adff81367c01956427a42a0f36"
+    },
+    {
+      "path": "brand-tokens.json",
+      "bytes": 859,
+      "sha256": "2c85204d9566b1f45ea4ea9d226833dfe354495c7019086cf0d5d169255e8935"
+    },
+    {
+      "path": "docs/IMPLEMENTACAO.md",
+      "bytes": 1457,
+      "sha256": "26854c055a458f7f002842fa6e88dfc0c2db7d8eb52deba4a56b71ca146487f9"
+    },
+    {
+      "path": "docs/NOTA-LICENCIAMENTO.md",
+      "bytes": 534,
+      "sha256": "76bd8580bd09959384bbae08cc8b9c560ca938804bdff92af901a896c4d830df"
+    },
+    {
+      "path": "docs/SCRIPT-IMPLEMENTACAO-CLAUDE.md",
+      "bytes": 2787,
+      "sha256": "c0ad3fd90c6e635854e30f5e4918a365301c7515b92c7baa2b989ba1a66a512a"
+    },
+    {
+      "path": "docs/VALIDACAO-CAMPO.md",
+      "bytes": 1167,
+      "sha256": "610180cf8daa67fce70fe30005ea4f2a0fdaab9d18cca2a30ca94ce444cac634"
+    },
+    {
+      "path": "docs/fonte-brand-guide.pdf",
+      "bytes": 43494,
+      "sha256": "ecda2ec284c691af5c210f0b650bbdb1a6e79140e4e458f5f7f771802abc16eb"
+    },
+    {
+      "path": "preview/fonte-brand-kit-preview.png",
+      "bytes": 93899,
+      "sha256": "741242751f09687a458a893676665dd2e09ce2fd4d124ae4d4d23ba376e89249"
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 3052,
+      "sha256": "41d87f68ca0302eed5d8f82cd30878b55bdeb1202487c2d15895631f074c60e5"
+    },
+    {
+      "path": "source/build_brand_kit.py",
+      "bytes": 28534,
+      "sha256": "725ba8445133bd654ffc9cc9ce7970a0e8845b49257d70a201f1dfc6bdcbd671"
+    },
+    {
+      "path": "test-materials/fonte-field-test.pdf",
+      "bytes": 19338,
+      "sha256": "e750f9e5834fc67f414a5784c6dd6cdd62fd4263908a1af4ede477a85ac03d56"
+    }
+  ]
+}

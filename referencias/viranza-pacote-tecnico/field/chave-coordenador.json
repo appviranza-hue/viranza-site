@@ -1,0 +1,29 @@
+{
+  "orders": {
+    "O1": [
+      "A7.4.1",
+      "B7",
+      "C7",
+      "D7"
+    ],
+    "O2": [
+      "C7",
+      "D7",
+      "A7.4.1",
+      "B7"
+    ],
+    "O3": [
+      "B7",
+      "A7.4.1",
+      "D7",
+      "C7"
+    ],
+    "O4": [
+      "D7",
+      "C7",
+      "B7",
+      "A7.4.1"
+    ]
+  },
+  "note": "Aplicador recebe somente as pranchas numeradas. A chave fica com o coordenador."
+}

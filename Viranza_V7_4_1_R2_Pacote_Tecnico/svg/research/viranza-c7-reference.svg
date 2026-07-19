@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+ role="img" aria-label="Viranza C7 V Núcleo">
+  <path fill="#0B1E3A" d="M8 8H20L32 35L27 42L8 8Z"/>
+  <path fill="#0B1E3A" d="M44 8H56L37 42L32 35L44 8Z"/>
+  <path fill="#0B1E3A" fill-rule="evenodd"
+        d="M22 40C22 54 42 54 42 40H37C37 47 27 47 27 40Z
+           M32 32A10 10 0 1 1 31.999 32Z"/>
+  <circle cx="32" cy="42" r="8" fill="#F5A623"/>
+</svg>

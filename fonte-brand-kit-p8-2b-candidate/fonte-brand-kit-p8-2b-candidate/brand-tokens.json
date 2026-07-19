@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json.schemastore.org/design-tokens.json",
+  "brand": {
+    "indigo": {
+      "value": "#384FD1",
+      "type": "color"
+    },
+    "indigoOnDark": {
+      "value": "#8B97FF",
+      "type": "color"
+    },
+    "surfaceDark": {
+      "value": "#0E1219",
+      "type": "color"
+    },
+    "textOnDark": {
+      "value": "#F2F4F7",
+      "type": "color"
+    }
+  },
+  "semantic": {
+    "confirmed": {
+      "value": "#16C784",
+      "type": "color"
+    },
+    "planned": {
+      "value": "#FF9F1A",
+      "type": "color"
+    },
+    "attention": {
+      "value": "#FFD166",
+      "type": "color"
+    },
+    "error": {
+      "value": "#FF6470",
+      "type": "color"
+    }
+  },
+  "logo": {
+    "microMaxCssPx": {
+      "value": 24,
+      "type": "dimension"
+    },
+    "masterMinCssPx": {
+      "value": 32,
+      "type": "dimension"
+    }
+  }
+}

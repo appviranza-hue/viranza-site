@@ -1,0 +1,14 @@
+:root {
+  --fonte-brand-indigo: #384FD1;
+  --fonte-brand-indigo-on-dark: #8B97FF;
+  --fonte-surface-dark: #0E1219;
+  --fonte-text-on-dark: #F2F4F7;
+  --fonte-confirmed: #16C784;
+  --fonte-planned: #FF9F1A;
+  --fonte-attention: #FFD166;
+  --fonte-error: #FF6470;
+}
+
+.fonte-logo { display:inline-block; color:var(--fonte-brand-indigo); }
+[data-theme="dark"] .fonte-logo { color:var(--fonte-brand-indigo-on-dark); }
+.fonte-logo img { display:block; width:100%; height:auto; }
