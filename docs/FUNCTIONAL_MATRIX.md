@@ -25,7 +25,7 @@ Conforme item 41 (critérios de aceite), a Seção 3 da página ERP ("Transforme
 
 ## IA com revisão humana explícita
 
-A Seção 6 ("IA em cada etapa. Você no controle.") declara explicitamente os princípios: assistência, explicação, revisão humana, permissões, nenhum efeito crítico silencioso — e fecha com "A inteligência ajuda a preparar, interpretar e recomendar. A decisão continua sendo sua."
+A Seção 6 ("Inteligência aplicada à operação. Decisões sob seu controle.") declara explicitamente os princípios: assistência, explicação, revisão humana, permissões, nenhum efeito crítico silencioso — e fecha com "A inteligência ajuda a preparar, interpretar e recomendar. A decisão continua sendo sua." A grade visual foi limitada a seis contextos operacionais; "Suporte" foi retirado desse conjunto para não sugerir uma capacidade equivalente enquanto orientação e diagnóstico permanecem em evolução.
 
 ## Teste pendente
 

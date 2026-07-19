@@ -252,4 +252,20 @@ A pedido explícito do usuário, foram incorporados visuais do Fontê e capturas
 
 **Validação:** dimensões reais dos seis PNGs conferidas; referências e arquivos correspondentes validados; um H1 por página; `noindex,nofollow` preservado; `robots.txt` continua com `Disallow: /`; nenhuma ocorrência das capturas excluídas foi copiada para `site/`. A renderização automatizada local não pôde ser concluída porque o navegador desta sessão bloqueou tanto `127.0.0.1` quanto `file://`; a restrição não foi contornada. Recomenda-se uma conferência visual humana antes do próximo commit.
 
+**Correção posterior de legenda:** a inspeção do primeiro deploy revelou que `var(--space-20)` era usado em componentes, mas não existia na escala de tokens, invalidando declarações de `padding` — incluindo a das legendas. O token `--space-20: 20px` foi acrescentado à escala, restabelecendo o espaçamento interno nas duas legendas do Fontê, nas quatro do ERP e nos demais componentes que já referenciavam legitimamente esse intervalo.
+
 Backup em `backups/product-visuals-20260719-180640/`. Nenhum deploy, publicação, commit, push ou alteração de DNS foi realizado.
+## 31. Adendo — refinamento visual consolidado de navegação e produtos (2026-07-19)
+
+Revisão geral realizada sobre os achados visuais levantados pelo usuário, sem reconstrução do site e sem alteração de marca, arquitetura, `noindex` ou `robots.txt`.
+
+- Cabeçalho das 7 páginas com navegação completa: Fontê ganhou acesso textual e Viranza ERP ganhou CTA principal; a versão móvel apresenta os dois produtos em botões separados. `Viranza ERP` foi protegido contra quebra interna nos CTAs e o breakpoint do menu compacto foi ampliado para `1179px`.
+- Home: o símbolo isolado do Fontê no bloco escuro foi substituído pelo wordmark oficial completo.
+- `/fonte/`: o símbolo isolado do hero foi substituído pelo visual conceitual de mapa já aprovado e acompanhado da legenda explícita "Conceito visual da experiência".
+- `/erp/`: o símbolo isolado do hero foi substituído por captura real e segura do ambiente de teste, acompanhada de legenda de demonstração.
+- Jornada operacional do ERP: as 7 etapas receberam descrições curtas, cartões equilibrados e distribuição responsiva de 1/2/7 colunas, eliminando o agrupamento visual órfão de 5+2.
+- Inteligência assistiva: o título foi tornado mais preciso, a linguagem de integração progressiva foi preservada e o cartão "Suporte" foi removido da grade para não equiparar uma função em evolução às demais áreas. A seção agora fecha em 6 cartões simétricos.
+- Nenhum status de produto foi promovido. As ressalvas do Fontê, o catálogo funcional do ERP e os textos de desenvolvimento permanecem coerentes com suas matrizes.
+- Testes: 8 páginas com um H1, `noindex,nofollow`, IDs únicos e recursos locais existentes; `robots.txt` continua `Disallow: /`; JavaScript passou em `node --check`; nenhuma variável CSS indefinida; `git diff --check` sem erro.
+- Backup: `backups/consolidated-visual-refinement-20260719/`.
+- Nenhum commit, push, deploy, alteração de DNS ou publicação foi realizado.

@@ -117,9 +117,25 @@ summary::-webkit-details-marker {
   align-items: center;
   gap: var(--space-16);
 }
+.nav-product-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-target-min);
+  color: var(--color-link);
+  font-weight: 600;
+}
+.nav-product-link:hover {
+  color: var(--viranza-movement-blue);
+}
+.nav-product-cta {
+  white-space: nowrap;
+}
+.nowrap {
+  white-space: nowrap;
+}
 
 /* Menu mobile */
-@media (max-width: 1023px) {
+@media (max-width: 1179px) {
   .site-nav {
     position: static;
   }
@@ -179,7 +195,7 @@ summary::-webkit-details-marker {
     margin-top: var(--space-16);
   }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1180px) {
   .site-nav {
     flex: 0 1 760px;
     min-width: 0;
@@ -341,6 +357,49 @@ summary::-webkit-details-marker {
 .flow-graphic--on-dark {
   background: rgb(255 255 255 / 4%);
   border-color: rgb(255 255 255 / 16%);
+}
+.product-brand-visual__wordmark {
+  width: min(58%, 280px);
+  height: auto;
+}
+
+/* Visuais reais/conceituais usados nos heróis dos produtos */
+.hero-product-visual {
+  margin: 0;
+  overflow: hidden;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-alt);
+  box-shadow: var(--shadow-sm);
+}
+.hero-product-visual img {
+  width: 100%;
+  height: clamp(280px, 38vw, 440px);
+  object-fit: cover;
+  display: block;
+}
+.hero-product-visual--fonte img {
+  object-position: 72% center;
+}
+.hero-product-visual--erp img {
+  object-position: left top;
+}
+.hero-product-visual figcaption {
+  padding: var(--space-12) var(--space-16);
+  color: var(--color-text-muted);
+  font-size: var(--fs-body-sm);
+  background: var(--color-surface);
+}
+@media (max-width: 639px) {
+  .hero-product-visual img {
+    height: 300px;
+  }
+  .hero-product-visual--fonte img {
+    object-position: 76% center;
+  }
+  .hero-product-visual--erp img {
+    height: 250px;
+  }
 }
 
 /* Variante de coluna única para listas de catálogo curtas.
@@ -513,6 +572,50 @@ summary::-webkit-details-marker {
 .journey-list h3 {
   font-size: var(--fs-h4);
   font-weight: 600;
+}
+.journey-list--connected {
+  gap: var(--space-24);
+}
+.journey-list--connected li {
+  position: relative;
+  padding: var(--space-20) var(--space-16) var(--space-16);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+.journey-list--connected li::before {
+  color: var(--viranza-blue);
+}
+.journey-list--connected li:last-child {
+  border-color: rgb(245 166 35 / 55%);
+  background: rgb(245 166 35 / 7%);
+}
+.journey-list--connected p {
+  margin-top: var(--space-8);
+  color: var(--color-text-muted);
+  font-size: var(--fs-body-sm);
+}
+@media (min-width: 768px) and (max-width: 1099px) {
+  .journey-list--connected {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  .journey-list--connected {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: var(--space-12);
+  }
+  .journey-list--connected li {
+    padding-inline: var(--space-12);
+  }
+  .journey-list--connected h3 {
+    font-size: var(--fs-body);
+  }
+}
+
+.ai-capability-grid .card {
+  min-height: 100%;
+  border-top: 3px solid rgb(72 118 232 / 72%);
 }
 
 /* Catálogo funcional — details/summary */
