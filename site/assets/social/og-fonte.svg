@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" role="img" aria-label="Fontê, desenvolvido pela Viranza — O movimento do comércio, mais fácil de encontrar">
+  <rect width="1200" height="630" fill="#0E1219"/>
+  <image href="../brand/fonte/fonte-symbol-master-indigo-light.svg" xlink:href="../brand/fonte/fonte-symbol-master-indigo-light.svg" x="100" y="110" width="130" height="130"/>
+  <text x="100" y="300" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-size="56" font-weight="600" fill="#8B97FF">fontê</text>
+  <text x="100" y="345" font-family="'Inter',system-ui,sans-serif" font-size="22" fill="#F2F4F7" opacity="0.7">Fontê, desenvolvido pela Viranza.</text>
+  <text x="100" y="400" font-family="'Inter',system-ui,sans-serif" font-size="30" fill="#F2F4F7">O movimento do comércio,</text>
+  <text x="100" y="440" font-family="'Inter',system-ui,sans-serif" font-size="30" fill="#F2F4F7">mais fácil de encontrar.</text>
+  <image href="../brand/viranza/viranza-symbol-negative.svg" xlink:href="../brand/viranza/viranza-symbol-negative.svg" x="1060" y="60" width="40" height="40" opacity="0.6"/>
+</svg>

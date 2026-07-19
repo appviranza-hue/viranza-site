@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" role="img" aria-label="Viranza — Tecnologia construída a partir do comércio real">
+  <rect width="1200" height="630" fill="#0B1E3A"/>
+  <image href="../brand/viranza/viranza-symbol-negative.svg" xlink:href="../brand/viranza/viranza-symbol-negative.svg" x="100" y="120" width="120" height="120"/>
+  <text x="100" y="300" font-family="'Space Grotesk','Inter',system-ui,sans-serif" font-size="56" font-weight="600" fill="#ffffff">Viranza</text>
+  <text x="100" y="360" font-family="'Inter',system-ui,sans-serif" font-size="30" fill="#ffffff" opacity="0.92">Tecnologia construída a partir</text>
+  <text x="100" y="400" font-family="'Inter',system-ui,sans-serif" font-size="30" fill="#ffffff" opacity="0.92">do comércio real.</text>
+  <circle cx="1080" cy="90" r="10" fill="#F5A623"/>
+</svg>

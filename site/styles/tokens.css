@@ -1,0 +1,66 @@
+/*
+  Tokens globais do site institucional Viranza.
+  Cores de marca ficam em brand-viranza.css e brand-fonte.css;
+  aqui vivem apenas estrutura, espaçamento e primitivas neutras.
+*/
+
+:root {
+  /* Espaçamento — base 4px */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-128: 128px;
+
+  /* Seções */
+  --section-padding-sm: var(--space-48);
+  --section-padding-md: var(--space-80);
+  --section-padding-lg: var(--space-128);
+
+  /* Largura */
+  --container-max-width: 1240px;
+  --text-max-width: 70ch;
+  --text-max-width-narrow: 60ch;
+
+  /* Raio */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Borda */
+  --border-width: 1px;
+  --border-color: rgb(11 30 58 / 12%);
+  --border-color-strong: rgb(11 30 58 / 24%);
+
+  /* Sombra — discreta, sem aparência de painel SaaS */
+  --shadow-sm: 0 1px 2px rgb(11 30 58 / 6%);
+  --shadow-md: 0 4px 16px rgb(11 30 58 / 8%);
+
+  /* Transição */
+  --transition-fast: 120ms ease;
+  --transition-base: 220ms ease;
+
+  /* Neutros */
+  --neutral-0: #ffffff;
+  --neutral-50: #f6f7f9;
+  --neutral-100: #eceef2;
+  --neutral-600: #55606e;
+  --neutral-800: #24303f;
+
+  /* Tamanho de alvo de toque */
+  --tap-target-min: 44px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-padding-sm: var(--space-64);
+    --section-padding-md: var(--space-96);
+  }
+}

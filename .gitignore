@@ -1,0 +1,68 @@
+# .gitignore — repositório Viranza
+#
+# site/ é a fonte publicável permanente (usada como diretório de saída do
+# Cloudflare Pages). Tudo abaixo existe no disco local para trabalho e
+# auditoria, mas não deve ir para o GitHub: backups, capturas de tela,
+# pacotes de entrega já validados e materiais brutos de referência.
+
+# --- Backups locais ---
+# Snapshots criados antes de cada missão de edição. Ficam só no disco local;
+# o histórico do Git já cumpre esse papel a partir do primeiro commit.
+backups/
+
+# --- Auditoria e capturas geradas ---
+# Screenshots, inventários e relatórios de auditoria visual/técnica gerados
+# durante o trabalho. Não fazem parte do site nem do histórico permanente.
+auditoria/
+
+# --- Pacotes de entrega Cloudflare Pages ---
+# Cópias pontuais de site/ já validadas para upload manual. site/ é a fonte
+# de verdade; recriar o pacote sempre que necessário, não versioná-lo.
+pacote-cloudflare-pages-*/
+pacote-cloudflare-pages-*.zip
+
+# --- Materiais brutos, pacotes originais e referências ---
+# Insumos de design/marca anteriores à implementação; não são necessários
+# para executar ou publicar o site.
+originais/
+referencias/
+Viranza_V7_4_1_R2_Pacote_Tecnico/
+Viranza_V7_4_1_R2_Pacote_Tecnico.zip
+fonte-brand-kit-p8-2b-candidate/
+fonte-brand-kit-p8-2b-candidate.zip
+/*.zip
+
+# --- Configuração local de ferramentas de IA/automação ---
+# Específica desta máquina/usuário; não é necessária para outros
+# colaboradores nem para o Cloudflare Pages.
+.claude/
+.agents/
+CLAUDE.local.md
+
+# --- Credenciais e configuração pessoal ---
+# Nunca deve haver segredo real neste projeto (site estático sem backend),
+# mas a regra fica como proteção permanente.
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+*credentials*
+*secrets*
+
+# --- Caches, temporários e logs ---
+*.log
+*.tmp
+*.temp
+.cache/
+node_modules/
+
+# --- Artefatos de sistema operacional ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Artefatos de IDE ---
+.vscode/
+.idea/
+*.swp

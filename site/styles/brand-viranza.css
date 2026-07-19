@@ -1,0 +1,100 @@
+/*
+  Identidade Viranza — marca institucional dominante do site.
+  Cores confirmadas em SVG oficial: --viranza-deep-blue e --viranza-result-amber.
+  Demais tons documentados na referência de marca, tratados como paleta institucional aprovada.
+*/
+
+:root {
+  --viranza-deep-blue: #0B1E3A;
+  --viranza-blue: #1E56D6;
+  --viranza-movement-blue: #4C8DFF;
+  --viranza-result-amber: #F5A623;
+  --viranza-text-amber: #A65F00;
+
+  /* Papéis semânticos — usados no restante do CSS institucional */
+  --color-surface: #ffffff;
+  --color-surface-alt: var(--neutral-50);
+  --color-surface-dark: var(--viranza-deep-blue);
+  --color-text: var(--viranza-deep-blue);
+  --color-text-muted: var(--neutral-600);
+  --color-text-on-dark: #ffffff;
+  --color-text-on-dark-muted: rgb(255 255 255 / 72%);
+  --color-link: var(--viranza-blue);
+  --color-link-hover: var(--viranza-movement-blue);
+  --color-accent: var(--viranza-result-amber);
+  --color-accent-text: var(--viranza-text-amber);
+  --color-focus-ring: var(--viranza-movement-blue);
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-link);
+  text-underline-offset: 0.15em;
+}
+a:hover {
+  color: var(--color-link-hover);
+}
+
+::selection {
+  background: var(--viranza-movement-blue);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Seção clara (padrão) e seção escura (uso estratégico, não predominante) */
+.section-light {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+.section-alt {
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+.section-dark {
+  background: var(--color-surface-dark);
+  color: var(--color-text-on-dark);
+}
+.section-dark a { color: #ffffff; }
+.section-dark .text-muted { color: var(--color-text-on-dark-muted); }
+
+/* Âmbar Resultado (#F5A623): ponto de conclusão/decisão, nunca fundo grande,
+   nunca texto pequeno sobre branco (contraste ~2:1, reprovado em AA).
+   Para texto (como o rótulo eyebrow), usar Âmbar Texto (#A65F00, ~5:1). */
+.accent-dot {
+  color: var(--color-accent);
+}
+.eyebrow-accent {
+  color: var(--color-accent-text);
+}
+.badge-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--fs-body-sm);
+  font-weight: 600;
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--border-color-strong);
+  color: var(--color-text);
+}
+.badge-status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  flex-shrink: 0;
+}
+.section-dark .badge-status {
+  border-color: rgb(255 255 255 / 24%);
+  color: var(--color-text-on-dark);
+}
