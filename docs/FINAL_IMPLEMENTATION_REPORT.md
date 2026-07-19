@@ -221,3 +221,19 @@ Correções pontuais de acessibilidade/SEO técnico, sem reconstrução, sem alt
 **Pendências humanas:** nenhuma nova. As já registradas em `docs/PUBLICATION_CHECKLIST.md` (favicon definitivo, PNGs de Open Graph, revisão jurídica, validação de marca Fontê, domínio Cloudflare) continuam de pé e não foram afetadas.
 
 Backup em `backups/technical-refinement-2026-07-19-20260719-161947/`. Nenhum deploy, publicação, commit, push ou alteração de DNS foi realizado.
+
+## 31. Adendo — Atualização de canais de contato (2026-07-19)
+
+Substituição do e-mail ainda inexistente (`contato@viranza.com.br`) por telefone/WhatsApp provisórios, adição das redes sociais oficiais confirmadas e do endereço público de contato. Detalhamento completo, item a item, em `docs/PUBLICATION_CHECKLIST.md` §"Canais de contato e endereço".
+
+**Arquivos alterados:** `site/contato/index.html` (reestruturada: WhatsApp como CTA principal, telefone alternativo, redes sociais, endereço de contato, remoção do e-mail); `site/privacidade/index.html` (remoção da afirmação de contato exclusivo por e-mail, explicação de serviços externos sem pixel/SDK, meta/OG atualizados); `site/termos/index.html` (e-mail substituído por referência a `/contato/`); `site/index.html`, `site/fonte/index.html`, `site/erp/index.html`, `site/sobre/index.html`, `site/404.html` (rodapé: nova coluna/bloco "Redes" + endereço compacto; home também ganhou Microdata `sameAs`/`PostalAddress`); `site/styles/layout.css` (`.footer-grid` de 3 para 4 colunas de links); `site/styles/reset.css` (`address { font-style: normal }`).
+
+**Preservado, confirmado sem alteração:** nome acessível dinâmico do menu móvel, `aria-current="page"`, breadcrumbs semânticos, CSP e `_headers` (não tocados nesta missão), `noindex,nofollow`, `robots.txt`, identidade visual, posicionamento, estados funcionais do ERP, hipóteses do Fontê.
+
+**Não publicado:** LinkedIn (perfil `/in/`, não é página empresarial confirmada) e Google Perfil da Empresa (existente, mas em atualização) — registrados apenas em `docs/PUBLICATION_CHECKLIST.md` como pendências, sem nenhum link, iframe, mapa ou recurso do Google carregado no site.
+
+**Testes:** 32 screenshots (8 páginas × 4 breakpoints: 320/430/1024/1440px) sem overflow — incluindo o novo rodapé de 5 colunas. `404.html` confirmado corretamente estilizado via servidor HTTP real (mesma limitação já documentada de `file://` com caminhos absolutos). Validação estática das 8 páginas: 1 H1, `noindex`, sem IDs duplicados, sem links quebrados, tags balanceadas (incluindo `<address>`), todos os links externos com `target="_blank"` e `rel="noopener noreferrer"`. `node --check`, JSON (`site.webmanifest`, `organization.jsonld`), `sitemap.xml` e `_headers` validados. Busca recursiva confirmou zero ocorrências de `contato@viranza.com.br`, `mailto:`, `linkedin.com`, scripts/iframes/pixels externos — apenas as 5 URLs confirmadas (Facebook, Instagram, TikTok, WhatsApp, `tel:`) aparecem no código.
+
+**Achado durante os testes, sem relação com esta missão:** o repositório já possui um segundo commit (`de8032f`) e um remoto `origin` configurado, feitos pelo usuário fora desta sessão — nenhuma ação de commit/push foi tomada por esta missão; todas as edições permanecem apenas no diretório de trabalho, sem `git add`.
+
+Backup em `backups/contact-channels-update-2026-07-19-20260719-165122/`.

@@ -27,11 +27,15 @@ Todo o texto usado nas páginas veio literalmente do comando da missão original
 
 ## Sobre, Contato, Privacidade, Termos, 404
 
-Conteúdo implementado literalmente conforme itens 28–32 da missão. Nenhuma razão social foi declarada. Nenhuma cláusula abusiva foi criada. Nenhuma rede social foi listada sem confirmação (a seção "Redes" em `/contato/` está intencionalmente vazia, com um comentário HTML explicando o motivo).
+Conteúdo implementado literalmente conforme itens 28–32 da missão. Nenhuma razão social foi declarada. Nenhuma cláusula abusiva foi criada.
+
+**Atualização de canais de contato (2026-07-19):** ver `docs/PUBLICATION_CHECKLIST.md` e `docs/FINAL_IMPLEMENTATION_REPORT.md` para o detalhamento completo. Resumo: `/contato/` reestruturada com WhatsApp como canal principal, telefone provisório como alternativo, redes sociais confirmadas (Facebook, Instagram, TikTok) e endereço de contato; e-mail `contato@viranza.com.br` removido do conteúdo público por ainda não existir. `/privacidade/` e `/termos/` atualizadas para não afirmar mais contato exclusivo por e-mail.
 
 ## Rodapé global
 
 Implementado conforme item 33: wordmark Viranza, frase institucional, links de Produtos/Empresa/Informações, aviso "Fontê e Viranza ERP estão em desenvolvimento", ano automático via `data-current-year` + `site.js`, e "Todos os direitos reservados" sem "Viranza Tecnologia Ltda.".
+
+**Atualização (2026-07-19):** rodapé das 8 páginas ganhou uma 5ª coluna "Redes" (Facebook/Instagram/TikTok) e uma linha compacta de endereço de contato no bloco da marca. Na home, o bloco da marca carrega Microdata `Organization` com `sameAs` (as 3 redes) e `PostalAddress` estruturado — sem telefone, e-mail, LinkedIn ou Google Perfil, conforme instruído.
 
 ## Itens de conteúdo que a missão proibiu e que foram respeitados
 
