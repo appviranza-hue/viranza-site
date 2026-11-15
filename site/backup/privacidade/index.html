@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Política de privacidade do Viranza Backup</title>
+<meta name="description" content="Como o Viranza Backup acessa e usa dados no Google Drive com o escopo drive.file, como as cópias são guardadas e como revogar o acesso ou excluir os dados.">
+<link rel="canonical" href="https://www.viranza.com.br/backup/privacidade/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Viranza">
+<meta property="og:title" content="Política de privacidade do Viranza Backup">
+<meta property="og:description" content="Como o Viranza Backup acessa e usa dados no Google Drive com o escopo drive.file, como as cópias são guardadas e como revogar o acesso ou excluir os dados.">
+<meta property="og:url" content="https://www.viranza.com.br/backup/privacidade/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Política de privacidade do Viranza Backup">
+<meta name="twitter:description" content="Política de privacidade do Viranza Backup.">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../../favicon.ico">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="stylesheet" href="../../styles/reset.css">
+<link rel="stylesheet" href="../../styles/tokens.css">
+<link rel="stylesheet" href="../../styles/typography.css">
+<link rel="stylesheet" href="../../styles/brand-viranza.css">
+<link rel="stylesheet" href="../../styles/brand-fonte.css">
+<link rel="stylesheet" href="../../styles/layout.css">
+<link rel="stylesheet" href="../../styles/components.css">
+<link rel="stylesheet" href="../../styles/pages.css">
+<link rel="stylesheet" href="../../styles/utilities.css">
+<!-- Revisar juridicamente antes da publicação pública. -->
+</head>
+<body>
+<a class="skip-link" href="#main">Pular para o conteúdo principal</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="../../" class="brand-wordmark" aria-label="Viranza — página inicial">
+      <img src="../../assets/brand/viranza/viranza-wordmark-integrated-color.svg" alt="Viranza" width="182" height="45">
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <div class="desktop-nav">
+        <ul class="nav-list">
+          <li>
+            <details class="nav-submenu">
+              <summary>Produtos</summary>
+              <ul>
+                <li><a href="../../fonte/"><strong>Fontê</strong><br><small>Prepare, percorra e confira sua compra no Brás.</small></a></li>
+                <li><a href="../../erp/"><strong>Viranza ERP</strong><br><small>Gestão inteligente construída para a realidade do varejo.</small></a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="../../#visao">Nossa visão</a></li>
+          <li><a href="../../sobre/">Sobre</a></li>
+          <li><a href="../../contato/">Contato</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="../../fonte/" class="nav-product-link">Fontê</a>
+          <a href="../../erp/" class="btn-primary nav-product-cta">Conheça o <span class="nowrap">Viranza ERP</span></a>
+        </div>
+      </div>
+      <details class="nav-details" id="nav-details">
+        <summary class="nav-toggle" aria-label="Abrir menu de navegação">
+          <span aria-hidden="true">☰</span>
+          <span class="visually-hidden">Menu</span>
+        </summary>
+        <div class="nav-panel">
+          <ul class="nav-list">
+            <li>
+              <details class="nav-submenu">
+                <summary>Produtos</summary>
+                <ul>
+                  <li><a href="../../fonte/"><strong>Fontê</strong><br><small>Prepare, percorra e confira sua compra no Brás.</small></a></li>
+                  <li><a href="../../erp/"><strong>Viranza ERP</strong><br><small>Gestão inteligente construída para a realidade do varejo.</small></a></li>
+                </ul>
+              </details>
+            </li>
+            <li><a href="../../#visao">Nossa visão</a></li>
+            <li><a href="../../sobre/">Sobre</a></li>
+            <li><a href="../../contato/">Contato</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="../../fonte/" class="btn-secondary">Conheça o Fontê</a>
+            <a href="../../erp/" class="btn-primary">Conheça o <span class="nowrap">Viranza ERP</span></a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section section--md page-hero-simple">
+    <div class="container">
+      <nav aria-label="Navegação estrutural" class="breadcrumb"><a href="../../">Início</a> / <a href="../">Viranza Backup</a> / Política de privacidade</nav>
+      <h1>Política de privacidade do Viranza Backup</h1>
+      <p class="text-lg text-column">Esta política descreve como o Viranza Backup, ferramenta interna da Viranza, acessa e usa dados no Google Drive para criar e restaurar cópias de projetos.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container legal-content text-column">
+      <h2>Dados acessados e uso</h2>
+      <p>O Rclone acessa os arquivos do repositório criptografado e os metadados necessários no Drive, como identificadores de arquivos e pastas.</p>
+      <p>Ele usa esses dados para localizar, gravar e ler as cópias durante o backup e a restauração.</p>
+
+      <h2>Autorização no Google e escopo</h2>
+      <p>A ferramenta pede ao Google autorização via OAuth 2.0 com o escopo <code>drive.file</code>:</p>
+      <p><code>https:/<wbr>/www.<wbr>googleapis.<wbr>com/<wbr>auth/<wbr>drive.<wbr>file</code></p>
+      <p>Esse escopo concede acesso por arquivo. Ele cobre os arquivos criados pelo app e aqueles cujo acesso seja concedido explicitamente ao app.</p>
+      <p>O Rclone usa essa autorização para os arquivos do repositório que cria.</p>
+
+      <h2>Criptografia e envio</h2>
+      <p>O Restic criptografa o repositório localmente antes de qualquer envio. Depois, o Rclone transfere o repositório criptografado para o Google Drive.</p>
+
+      <h2>Restauração</h2>
+      <p>A restauração exige acesso ao repositório e a senha do Restic.</p>
+
+      <h2>Tokens de acesso</h2>
+      <p>O Google emite tokens de acesso e, quando aplicável, de renovação para essa autorização.</p>
+      <p>O Rclone mantém esses tokens na configuração local do equipamento em que a ferramenta é executada. A autorização é tratada pelo Rclone diretamente com o Google.</p>
+
+      <h2>Retenção e exclusão</h2>
+      <p>As cópias permanecem no Google Drive até a remoção.</p>
+      <p>O responsável pela conta que possui o repositório pode mover a pasta do repositório para a lixeira e excluí-la definitivamente pelo Drive. Itens na lixeira permanecem armazenados até a exclusão definitiva.</p>
+
+      <h2>Revogação do acesso</h2>
+      <p>Para revogar o acesso, siga o link das <a href="https://myaccount.google.com/connections" rel="noopener noreferrer">conexões da Conta Google</a>, selecione o aplicativo vinculado e remova o acesso.</p>
+      <p>Após a revogação, as cópias existentes permanecem no Drive até a exclusão.</p>
+      <p>Para remover a conexão OAuth da configuração local, exclua o remote correspondente com <code>rclone config</code> no equipamento em que a ferramenta é executada.</p>
+
+      <h2>Contato</h2>
+      <p>Envie dúvidas ou solicitações sobre esta política pelos canais da nossa página de <a href="../../contato/">Contato</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../../" class="brand-wordmark" aria-label="Viranza — página inicial">
+          <img src="../../assets/brand/viranza/viranza-wordmark-integrated-negative.svg" alt="Viranza" width="182" height="45">
+        </a>
+        <p class="footer-tagline">Tecnologia construída a partir do comércio real. Produtos digitais para conectar o mercado e organizar operações reais.</p>
+        <p class="footer-tagline mt-8">Endereço de contato: Av. Joaquim Antônio Ferreira, 470 — Recreio, MG.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Produtos</p>
+        <div class="footer-links">
+          <a href="../../fonte/">Fontê</a>
+          <a href="../../erp/">Viranza ERP</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Empresa</p>
+        <div class="footer-links">
+          <a href="../../sobre/">Sobre</a>
+          <a href="../../contato/">Contato</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Informações</p>
+        <div class="footer-links">
+          <a href="../../privacidade/">Privacidade</a>
+          <a href="../../termos/">Termos</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Redes</p>
+        <div class="footer-links">
+          <a href="https://www.facebook.com/viranzatecnologia" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no Facebook (abre em nova guia)">Facebook</a>
+          <a href="https://www.instagram.com/viranzatecnologia/" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no Instagram (abre em nova guia)">Instagram</a>
+          <a href="https://www.tiktok.com/@viranzatecnologia" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no TikTok (abre em nova guia)">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">Fontê e Viranza ERP estão em desenvolvimento.</p>
+    <div class="footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> Viranza. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../../scripts/site.js" defer></script>
+</body>
+</html>

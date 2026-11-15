@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Viranza Backup | Viranza Tecnologia</title>
+<meta name="description" content="Viranza Backup: ferramenta interna da Viranza para criar e restaurar cópias de projetos com Restic, Rclone e Google Drive.">
+<link rel="canonical" href="https://www.viranza.com.br/backup/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Viranza">
+<meta property="og:title" content="Viranza Backup | Viranza Tecnologia">
+<meta property="og:description" content="Viranza Backup: ferramenta interna da Viranza para criar e restaurar cópias de projetos com Restic, Rclone e Google Drive.">
+<meta property="og:url" content="https://www.viranza.com.br/backup/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Viranza Backup | Viranza Tecnologia">
+<meta name="twitter:description" content="Ferramenta interna da Viranza para criar e restaurar cópias de projetos.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../styles/reset.css">
+<link rel="stylesheet" href="../styles/tokens.css">
+<link rel="stylesheet" href="../styles/typography.css">
+<link rel="stylesheet" href="../styles/brand-viranza.css">
+<link rel="stylesheet" href="../styles/brand-fonte.css">
+<link rel="stylesheet" href="../styles/layout.css">
+<link rel="stylesheet" href="../styles/components.css">
+<link rel="stylesheet" href="../styles/pages.css">
+<link rel="stylesheet" href="../styles/utilities.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Pular para o conteúdo principal</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="../" class="brand-wordmark" aria-label="Viranza — página inicial">
+      <img src="../assets/brand/viranza/viranza-wordmark-integrated-color.svg" alt="Viranza" width="182" height="45">
+    </a>
+    <nav class="site-nav" aria-label="Navegação principal">
+      <div class="desktop-nav">
+        <ul class="nav-list">
+          <li>
+            <details class="nav-submenu">
+              <summary>Produtos</summary>
+              <ul>
+                <li><a href="../fonte/"><strong>Fontê</strong><br><small>Prepare, percorra e confira sua compra no Brás.</small></a></li>
+                <li><a href="../erp/"><strong>Viranza ERP</strong><br><small>Gestão inteligente construída para a realidade do varejo.</small></a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="../#visao">Nossa visão</a></li>
+          <li><a href="../sobre/">Sobre</a></li>
+          <li><a href="../contato/">Contato</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="../fonte/" class="nav-product-link">Fontê</a>
+          <a href="../erp/" class="btn-primary nav-product-cta">Conheça o <span class="nowrap">Viranza ERP</span></a>
+        </div>
+      </div>
+      <details class="nav-details" id="nav-details">
+        <summary class="nav-toggle" aria-label="Abrir menu de navegação">
+          <span aria-hidden="true">☰</span>
+          <span class="visually-hidden">Menu</span>
+        </summary>
+        <div class="nav-panel">
+          <ul class="nav-list">
+            <li>
+              <details class="nav-submenu">
+                <summary>Produtos</summary>
+                <ul>
+                  <li><a href="../fonte/"><strong>Fontê</strong><br><small>Prepare, percorra e confira sua compra no Brás.</small></a></li>
+                  <li><a href="../erp/"><strong>Viranza ERP</strong><br><small>Gestão inteligente construída para a realidade do varejo.</small></a></li>
+                </ul>
+              </details>
+            </li>
+            <li><a href="../#visao">Nossa visão</a></li>
+            <li><a href="../sobre/">Sobre</a></li>
+            <li><a href="../contato/">Contato</a></li>
+          </ul>
+          <div class="nav-cta">
+            <a href="../fonte/" class="btn-secondary">Conheça o Fontê</a>
+            <a href="../erp/" class="btn-primary">Conheça o <span class="nowrap">Viranza ERP</span></a>
+          </div>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section section--md page-hero-simple">
+    <div class="container">
+      <nav aria-label="Navegação estrutural" class="breadcrumb"><a href="../">Início</a> / Viranza Backup</nav>
+      <h1>Viranza Backup</h1>
+      <p class="text-lg text-column">Ferramenta interna da Viranza para criar cópias de segurança de projetos e recuperar arquivos a partir delas.</p>
+      <div class="hero__actions">
+        <a href="privacidade/" class="btn-primary">Política de privacidade</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container legal-content text-column">
+      <h2>Como funciona</h2>
+      <p>O Viranza Backup combina três componentes, cada um com um papel definido:</p>
+      <ul>
+        <li><strong>Restic</strong> — cria o repositório de backup e o criptografa antes de qualquer envio. Na recuperação, é o Restic que lê os backups para restaurar os arquivos.</li>
+        <li><strong>Rclone</strong> — faz a conexão com o Google Drive, transferindo o repositório já criptografado.</li>
+        <li><strong>Google Drive</strong> — armazena o repositório criptografado na conta Google autorizada para essa finalidade.</li>
+      </ul>
+
+      <h2>Contato</h2>
+      <p>Envie dúvidas sobre o Viranza Backup pelos canais da nossa página de <a href="../contato/">Contato</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../" class="brand-wordmark" aria-label="Viranza — página inicial">
+          <img src="../assets/brand/viranza/viranza-wordmark-integrated-negative.svg" alt="Viranza" width="182" height="45">
+        </a>
+        <p class="footer-tagline">Tecnologia construída a partir do comércio real. Produtos digitais para conectar o mercado e organizar operações reais.</p>
+        <p class="footer-tagline mt-8">Endereço de contato: Av. Joaquim Antônio Ferreira, 470 — Recreio, MG.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Produtos</p>
+        <div class="footer-links">
+          <a href="../fonte/">Fontê</a>
+          <a href="../erp/">Viranza ERP</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Empresa</p>
+        <div class="footer-links">
+          <a href="../sobre/">Sobre</a>
+          <a href="../contato/">Contato</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Informações</p>
+        <div class="footer-links">
+          <a href="../privacidade/">Privacidade</a>
+          <a href="../termos/">Termos</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Redes</p>
+        <div class="footer-links">
+          <a href="https://www.facebook.com/viranzatecnologia" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no Facebook (abre em nova guia)">Facebook</a>
+          <a href="https://www.instagram.com/viranzatecnologia/" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no Instagram (abre em nova guia)">Instagram</a>
+          <a href="https://www.tiktok.com/@viranzatecnologia" target="_blank" rel="noopener noreferrer" aria-label="Viranza Tecnologia no TikTok (abre em nova guia)">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer-note">Fontê e Viranza ERP estão em desenvolvimento.</p>
+    <div class="footer-bottom">
+      <p>&copy; <span data-current-year>2026</span> Viranza. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../scripts/site.js" defer></script>
+</body>
+</html>
