@@ -1,5 +1,9 @@
 /* Ajustes específicos de página */
 
+.anchor-heading {
+  scroll-margin-block-start: var(--space-96);
+}
+
 .page-hero-simple h1 {
   margin-bottom: var(--space-16);
 }
